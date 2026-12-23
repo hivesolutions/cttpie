@@ -43,13 +43,13 @@
         "yonius": "^0.13.11"
     },
     "devDependencies": {
-        "eslint": "^8.57.0",
-        "eslint-config-hive": "^0.6.0",
+        "eslint": "^9.39.2",
+        "eslint-config-hive": "^0.7.1",
         "mocha": "^10.3.0",
         "nodemon": "^3.1.0",
-        "npm-check-updates": "^16.14.17",
+        "npm-check-updates": "^23.1.0",
         "prettier": "^3.2.5",
-        "prettier-config-hive": "^0.1.7",
+        "prettier-config-hive": "^0.1.8",
         "sort-package-json": "^2.8.0"
     },
     "engines": {
